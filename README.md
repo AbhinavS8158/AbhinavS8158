@@ -10,12 +10,14 @@
 
 ---
 
-# 👨‍💻 About Me
+# 👨💻 About Me
 
-I'm a Flutter developer passionate about building beautiful, high-performance cross-platform mobile applications. I enjoy solving real-world problems, creating clean UI, and writing maintainable code.
+I'm a Flutter developer passionate about building beautiful, high-performance cross-platform mobile applications and scalable backend APIs. I enjoy solving real-world problems, creating clean UI, and writing maintainable code.
 
 - 📱 Flutter
 - 🎯 Dart
+- 🐍 Python & ⚡ FastAPI
+- 🍃 MongoDB
 - 🔥 Firebase
 - 🌍 REST APIs
 - 📦 State Management (Provider, Bloc, GetX)
@@ -27,7 +29,7 @@ I'm a Flutter developer passionate about building beautiful, high-performance cr
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,androidstudio,vscode,figma,postman,antigravity,chatGPT" />
+<img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,mongodb,firebase,git,github,androidstudio,vscode,figma,postman,antigravity,chatGPT" />
 
 </div>
 
