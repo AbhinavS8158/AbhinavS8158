@@ -1,10 +1,10 @@
-<div align="center">
+ <div align="center">
 
 # Hi, I'm Abhinav 👋
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3500&pause=1000&center=true&vCenter=true&width=600&lines=Flutter+Developer;Mobile+App+Developer;Cross-Platform+App+Developer)](https://git.io/typing-svg)
 
-**Flutter Developer • Mobile Developer**
+**Flutter Developer • Mobile Developer • web Developer**
 
 </div>
 
